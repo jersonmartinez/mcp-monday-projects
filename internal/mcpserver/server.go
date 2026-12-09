@@ -13,7 +13,7 @@ import (
 )
 
 // Version is the server release version.
-const Version = "1.9.0"
+const Version = "1.10.0"
 
 // ServerInfoInput is intentionally empty; it makes the diagnostic tool easy to call.
 type ServerInfoInput struct{}

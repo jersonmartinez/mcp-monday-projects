@@ -6,6 +6,21 @@ All notable changes are documented here. The format follows
 
 ## [Unreleased]
 
+## [1.10.0] - 2026-12-09
+
+### 🚀 Features
+
+- **Fail-closed HTTP auth, scoped file uploads and audit sink** by @Jerson-Martinez-JEM0925 in [#95](https://github.com/jersonmartinez/mcp-monday-projects/pull/95).
+
+### 📦 Release data
+
+- **Version:** `v1.10.0` (`minor` bump from `v1.9.0` — new user-facing capability).
+- **Compatibility:** ✅ backwards-compatible feature release.
+- **Source:** pull request [#95](https://github.com/jersonmartinez/mcp-monday-projects/pull/95); merge commit `0cdac079f2e8`.
+- **Compare:** [`v1.9.0...v1.10.0`](https://github.com/jersonmartinez/mcp-monday-projects/compare/v1.9.0...v1.10.0).
+- **Container image:** `ghcr.io/jersonmartinez/mcp-monday-projects:1.10.0` (also `ghcr.io/jersonmartinez/mcp-monday-projects:1.10` and `ghcr.io/jersonmartinez/mcp-monday-projects:latest`).
+- **Upgrade:** `docker pull ghcr.io/jersonmartinez/mcp-monday-projects:1.10.0`.
+
 ## [1.9.0] - 2026-12-03
 
 ### 🚀 Features
